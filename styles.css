@@ -1,0 +1,332 @@
+body{
+    width: 1600px;
+    height: 2250px;
+}
+
+header{
+    width: 1600px;
+    height: 900px;
+    background: linear-gradient(to top, white, orange);
+}
+/*header*/
+.bigburger{
+    height: 600px;
+    position: relative;
+    top: -100px;
+    left: 740px;
+}
+
+.shop{
+    width: 70px;
+    position: relative;
+    left: 850px;
+    top: 101px;
+}
+
+.our{
+    position: relative;
+    width: 151.5px;
+    height: 37.47px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 25px;
+    left: 750px;
+    top: 77px;
+}
+
+.acsii{
+    position: relative;
+    width: 151.5px;
+    height: 37.47px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 25px;
+    left: 600px;
+    top: 77px;
+}
+
+.home{
+    position: relative;
+    width: 151.5px;
+    height: 37.47px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 25px;
+    left: 450px;
+    top: 77px; 
+}
+
+.inscription{
+    position: relative;
+    width: 288.42px;
+    height: 60.51px;
+    top: 77px;
+    left: 160px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.logo{
+    position: relative;
+    width: 66px;
+    height: 56.2px;
+    top: 77px;
+    left: 160px;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 30px; 
+    background-color: black;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.fast{
+    position: relative;
+    width: 572px;
+    height: 63px;
+    top: 340px;
+    left: 160px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 800;
+    font-style: Medium;
+    font-size: 32px; 
+}
+
+.make{
+    position: relative;
+    width: 497px;
+    height: 35px;
+    top: 340px;
+    left: 160px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 16px; 
+}
+
+.order{
+    position: relative;
+    width: 100px;
+    height: px;
+    top: 340px;
+    left: 160px;
+    font-family: sans-serif;
+    color: white;
+    font-weight: 400;
+    font-size: 24px; 
+    background-color: red;
+    border-radius: 50px;
+    padding: 15px;
+}
+/*===main===*/
+main{
+    width: 1600px;
+    height: 900px;
+    border: 1px;
+}
+
+.menu{
+    position: relative;
+    top: 3px;
+    left: 740px;
+    font-size: 45px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-style: bold;
+}
+
+.Burgers{
+    width: 450px;
+    height: 300px;
+    position: relative;
+    left: 87px;
+    opacity: 1;
+    border-radius: 50px;
+}
+
+.bur{
+    position: relative;
+    top: -30px;
+    left: 240px;
+    font-size: 35px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+.Chicken{
+    width: 450px;
+    height: 300px;
+    position: relative;
+    top: -416px;
+    left: 575px;
+    opacity: 1;
+    border-radius: 50px;
+}
+
+.chic{
+    position: relative;
+    top: -450px;
+    left: 660px;
+    font-size: 35px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+.Lunch{
+    width: 450px;
+    height: 300px;
+    position: relative;
+    top: -830px;
+    left: 1063px;
+    opacity: 1;
+    border-radius: 50px;
+}
+
+.lun{
+    position: relative;
+    top: -865px;
+    left: 1170px;
+    font-size: 35px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+.Sneaks{
+    width: 450px;
+    height: 300px;
+    position: relative;
+    top:-856px;
+    left: 87px;
+    opacity: 1;
+    border-radius: 50px;
+}
+
+.sne{
+    position: relative;
+    top: -885px;
+    left: 250px;
+    font-size: 35px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+.Salad{
+    width: 450px;
+    height: 300px;
+    position: relative;
+    top: -1270px;
+    left: 575px;
+    opacity: 1;
+    border-radius: 50px;
+}
+
+.sal{
+    position: relative;
+    top: -1299px;
+    left: 746px;
+    font-size: 35px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500; 
+}
+
+.Desserts{
+    width: 450PX;
+    height: 300PX;
+    position: relative;
+    top: -1685px;
+    left: 1063px;
+    opacity: 1;
+    border-radius: 50px;
+}
+
+.des{
+    position: relative;
+    top: -1713px;
+    left: 1222px;
+    font-size: 35px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500; 
+}
+/*footer*/
+.background{
+    background: linear-gradient(to bottom, white, rgb(255, 174, 0));
+    max-width: 1600px;
+    height: 450px;
+    top: 1799px;
+}
+
+.programm{
+    position: relative;
+    width: 251px;
+    height: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    left: 297px;
+    top: 157px;
+}
+
+.politick{
+    position: relative;
+    width: 337px;
+    height: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    left: 665px;
+    top: 115px;
+}
+
+.dogovor{
+    position: relative;
+    width: 174px;
+    height: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    left: 1100px;
+    top: 72px;
+}
+
+.line-footer_2{
+    position: relative;
+    left: 720px;
+    top: 100px;
+    width: 213px;
+    height: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+}
+
+.line-footer_3{
+    position: relative;
+    left: 705px;
+    top: 100px;
+    width: 251px;
+    height: 24px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+}
+
+.vk{
+    position: relative;
+    height: 55px;
+    left: 763px;
+    top: 80px;
+}
+
+.tg{
+    position: relative;
+    height: 60px;
+    left: 768px;
+    top: 83px;
+}
