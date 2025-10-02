@@ -17,7 +17,9 @@ header{
 }
 
 .shop{
-    width: 70px;
+    width: 90px;
+    height: 85px;
+    border-radius: 90px;
     position: relative;
     left: 850px;
     top: 101px;
@@ -118,9 +120,8 @@ header{
 
 .order{
     position: relative;
-    width: 100px;
-    height: px;
-    top: 340px;
+    width: 140px;
+    bottom: 210px;
     left: 160px;
     font-family: sans-serif;
     color: white;
@@ -130,6 +131,11 @@ header{
     border-radius: 50px;
     padding: 15px;
 }
+
+a:hover{
+    color: red;
+}
+
 /*===main===*/
 main{
     width: 1600px;
@@ -283,8 +289,8 @@ main{
     height: 24px;
     font-family: "Montserrat", sans-serif;
     font-size: 20px;
-    left: 665px;
-    top: 115px;
+    left: 465px;
+    top: 157px;
 }
 
 .dogovor{
@@ -293,14 +299,14 @@ main{
     height: 24px;
     font-family: "Montserrat", sans-serif;
     font-size: 20px;
-    left: 1100px;
-    top: 72px;
+    left: 700px;
+    top: 157px;
 }
 
 .line-footer_2{
     position: relative;
-    left: 720px;
-    top: 100px;
+    left: 735px;
+    top: 160px;
     width: 213px;
     height: 24px;
     font-family: "Montserrat", sans-serif;
@@ -309,8 +315,8 @@ main{
 
 .line-footer_3{
     position: relative;
-    left: 705px;
-    top: 100px;
+    left: 715px;
+    top: 150px;
     width: 251px;
     height: 24px;
     font-family: "Montserrat", sans-serif;
@@ -320,13 +326,13 @@ main{
 .vk{
     position: relative;
     height: 55px;
-    left: 763px;
-    top: 80px;
+    left: 773px;
+    top: 120px;
 }
 
 .tg{
     position: relative;
     height: 60px;
-    left: 768px;
-    top: 83px;
+    left: 778px;
+    top: 122px;
 }
